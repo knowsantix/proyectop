@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f3ec">
+  <title>Descubre productos | MIVORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="productos.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <span>✳</span> Descubre nuevas marcas, encuentra tus favoritos y compra diferente.
+  </div>
+
+  <header class="header">
+    <a href="../index/index.html" class="logo">mivora<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="../index/index.html">Inicio</a>
+      <a href="productos.html" class="active">Productos</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#catalogo">Explorar</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button favorite-header" id="showFavorites" aria-label="Ver favoritos">
+        ♡ <span class="header-label">Favoritos</span>
+        <small id="favoriteCount">0</small>
+      </button>
+      <button class="cart-button" id="openCart">
+        <span>Bolsa</span>
+        <span class="cart-symbol">↗</span>
+        <small id="cartCount">0</small>
+      </button>
+      <a href="../login/login.html" class="account-link">Mi cuenta</a>
+    </div>
+
+    <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> EL UNIVERSO MIVORA</div>
+        <h1>Hay cosas que<br>simplemente <em>encuentras.</em></h1>
+        <p>Un lugar para descubrir productos especiales, marcas diferentes y pequeños detalles que hacen parte de tu día.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="primary-button">Descubrir productos <span>↗</span></a>
+          <a href="#categorias" class="text-button">Ver categorías <span>↓</span></a>
+        </div>
+        <div class="hero-footnote">
+          <span class="pulse-dot"></span>
+          Explora algo nuevo hoy
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1000&q=85" alt="Selección de productos y objetos de diseño">
+          <div class="photo-overlay"></div>
+          <div class="hero-photo-caption">
+            <span>OBJETOS PARA DISFRUTAR</span>
+            <strong>Encuentra tu próximo favorito.</strong>
+          </div>
+        </div>
+        <div class="floating-note">
+          <span class="note-icon">✳</span>
+          <div><strong>Hecho para descubrir</strong><small>El universo de MIVORA</small></div>
+        </div>
+        <span class="hero-side-label">MIVORA — CURATED DISCOVERIES</span>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✳</span> Nuevas marcas por descubrir</div>
+      <div><span>◇</span> Productos para cada momento</div>
+      <div><span>↗</span> Un solo lugar, muchas opciones</div>
+    </section>
+
+    <section class="categories section-wrap" id="categorias">
+      <div class="section-top reveal">
+        <div>
+          <span class="eyebrow">EXPLORA A TU MANERA</span>
+          <h2>¿Qué te gustaría <em>encontrar?</em></h2>
+        </div>
+        <p>Encuentra inspiración en cada categoría.</p>
+      </div>
+
+      <div class="category-list">
+        <button class="category-tile active" data-category="Todos">
+          <span class="category-icon">✳</span>
+          <span><strong>Todo</strong><small>Ver colección</small></span>
+          <span class="category-arrow">↗</span>
+        </button>
+        <button class="category-tile" data-category="Tecnología">
+          <span class="category-icon">⌁</span>
+          <span><strong>Tecnología</strong><small>Conecta contigo</small></span>
+          <span class="category-arrow">↗</span>
+        </button>
+        <button class="category-tile" data-category="Hogar">
+          <span class="category-icon">⌂</span>
+          <span><strong>Hogar</strong><small>Espacios con vida</small></span>
+          <span class="category-arrow">↗</span>
+        </button>
+        <button class="category-tile" data-category="Cuidado personal">
+          <span class="category-icon">✧</span>
+          <span><strong>Cuidado personal</strong><small>Detalles cotidianos</small></span>
+          <span class="category-arrow">↗</span>
+        </button>
+        <button class="category-tile" data-category="Moda">
+          <span class="category-icon">◇</span>
+          <span><strong>Moda</strong><small>Tu propio estilo</small></span>
+          <span class="category-arrow">↗</span>
+        </button>
+        <button class="category-tile" data-category="Alimentos">
+          <span class="category-icon">❋</span>
+          <span><strong>Alimentos</strong><small>Buenos sabores</small></span>
+          <span class="category-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="catalog-heading reveal">
+        <div>
+          <span class="eyebrow">LA SELECCIÓN MIVORA</span>
+          <h2>Productos para <em>descubrir.</em></h2>
+          <p>Una selección de objetos que merecen un lugar en tu día.</p>
+        </div>
+        <div class="catalog-total"><strong id="productCount">12</strong><span>productos<br>en la selección</span></div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-field">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Busca un producto, una marca..." autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="toolbar-right">
+          <span class="filter-label">ORDENAR POR</span>
+          <select id="sortSelect" aria-label="Ordenar productos">
+            <option value="featured">Recomendados</option>
+            <option value="low">Menor precio</option>
+            <option value="high">Mayor precio</option>
+            <option value="name">Nombre A-Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="catalog-status">
+        <span id="resultsLabel">Mostrando todos los productos</span>
+        <button id="resetFilters">Limpiar filtros ×</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card" data-name="Audífonos Studio" data-brand="NOVA" data-category="Tecnología" data-price="89900" data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85" data-description="Audífonos de diseño moderno para acompañarte con tu música, tus series y tus momentos favoritos." data-code="TEC-001">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Audífonos de diseño moderno" loading="lazy">
+            <span class="product-badge">DESTACADO</span>
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>TECNOLOGÍA</span><span>NOVA</span></div>
+            <h3>Audífonos Studio</h3>
+            <p>Sonido para cada momento.</p>
+            <div class="product-bottom"><strong>$89.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Lámpara Aura" data-brand="CASA NORTE" data-category="Hogar" data-price="64900" data-image="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85" data-description="Una lámpara decorativa de líneas sencillas para darle personalidad y calidez a tus espacios." data-code="HOG-002">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=85" alt="Lámpara decorativa para el hogar" loading="lazy">
+            <span class="product-badge badge-new">NUEVO</span>
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>HOGAR</span><span>CASA NORTE</span></div>
+            <h3>Lámpara Aura</h3>
+            <p>Un ambiente diferente.</p>
+            <div class="product-bottom"><strong>$64.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Crema Botanical" data-brand="BOTANICAL" data-category="Cuidado personal" data-price="42900" data-image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85" data-description="Un producto de cuidado personal con una presentación sencilla y una estética natural." data-code="CUI-003">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="Producto de cuidado personal" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>CUIDADO PERSONAL</span><span>BOTANICAL</span></div>
+            <h3>Crema Botanical</h3>
+            <p>Un detalle para tu rutina.</p>
+            <div class="product-bottom"><strong>$42.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Bolso Everyday" data-brand="ATELIER" data-category="Moda" data-price="119900" data-image="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1000&q=85" data-description="Un bolso versátil con un diseño atemporal, pensado para acompañar tus planes cotidianos." data-code="MOD-004">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85" alt="Bolso de moda" loading="lazy">
+            <span class="product-badge">POPULAR</span>
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>MODA</span><span>ATELIER</span></div>
+            <h3>Bolso Everyday</h3>
+            <p>Diseño para todos tus días.</p>
+            <div class="product-bottom"><strong>$119.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Botella Terra" data-brand="CASA NORTE" data-category="Hogar" data-price="35900" data-image="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=1000&q=85" data-description="Botella reutilizable de estilo minimalista, práctica para llevar contigo durante el día." data-code="HOG-005">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=85" alt="Botella reutilizable" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>HOGAR</span><span>CASA NORTE</span></div>
+            <h3>Botella Terra</h3>
+            <p>Simple, útil y reutilizable.</p>
+            <div class="product-bottom"><strong>$35.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Reloj Minimal" data-brand="ATELIER" data-category="Moda" data-price="149900" data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=85" data-description="Un reloj de estética limpia y elegante que combina con diferentes estilos." data-code="MOD-006">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Reloj minimalista" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>MODA</span><span>ATELIER</span></div>
+            <h3>Reloj Minimal</h3>
+            <p>Un clásico de todos los días.</p>
+            <div class="product-bottom"><strong>$149.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Parlante Move" data-brand="NOVA" data-category="Tecnología" data-price="79900" data-image="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=85" data-description="Un parlante portátil con un diseño compacto para disfrutar de tu música en distintos espacios." data-code="TEC-007">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=85" alt="Parlante portátil" loading="lazy">
+            <span class="product-badge badge-new">NUEVO</span>
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>TECNOLOGÍA</span><span>NOVA</span></div>
+            <h3>Parlante Move</h3>
+            <p>Tu música, a tu manera.</p>
+            <div class="product-bottom"><strong>$79.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Café Origen" data-brand="ORIGEN" data-category="Alimentos" data-price="28900" data-image="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1000&q=85" data-description="Café de origen colombiano presentado para quienes disfrutan descubrir nuevos sabores." data-code="ALI-008">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=85" alt="Café y granos de café" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>ALIMENTOS</span><span>ORIGEN</span></div>
+            <h3>Café Origen</h3>
+            <p>Un sabor para disfrutar.</p>
+            <div class="product-bottom"><strong>$28.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Gafas Sol" data-brand="ATELIER" data-category="Moda" data-price="69900" data-image="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=85" data-description="Gafas de sol de inspiración clásica para complementar distintos estilos." data-code="MOD-009">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=85" alt="Gafas de sol" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>MODA</span><span>ATELIER</span></div>
+            <h3>Gafas Sol</h3>
+            <p>Un toque para tu estilo.</p>
+            <div class="product-bottom"><strong>$69.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Jarrón Forma" data-brand="CASA NORTE" data-category="Hogar" data-price="55900" data-image="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=1000&q=85" data-description="Pieza decorativa de inspiración artesanal para darle un toque especial a tus espacios." data-code="HOG-010">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=85" alt="Jarrón decorativo" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>HOGAR</span><span>CASA NORTE</span></div>
+            <h3>Jarrón Forma</h3>
+            <p>Detalles que transforman espacios.</p>
+            <div class="product-bottom"><strong>$55.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Serum Botanical" data-brand="BOTANICAL" data-category="Cuidado personal" data-price="52900" data-image="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85" data-description="Un producto de cuidado personal con presentación elegante para complementar tu rutina." data-code="CUI-011">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=85" alt="Producto cosmético" loading="lazy">
+            <span class="product-badge badge-new">NUEVO</span>
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>CUIDADO PERSONAL</span><span>BOTANICAL</span></div>
+            <h3>Serum Botanical</h3>
+            <p>Un momento para ti.</p>
+            <div class="product-bottom"><strong>$52.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Taza Nórdica" data-brand="CASA NORTE" data-category="Hogar" data-price="24900" data-image="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=1000&q=85" data-description="Una taza de diseño sencillo para acompañar tus bebidas favoritas." data-code="HOG-012">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=85" alt="Taza de cerámica" loading="lazy">
+            <button class="heart-button" aria-label="Añadir a favoritos">♡</button>
+            <button class="quick-button">Vista rápida <span>↗</span></button>
+          </div>
+          <div class="product-details">
+            <div class="product-meta"><span>HOGAR</span><span>CASA NORTE</span></div>
+            <h3>Taza Nórdica</h3>
+            <p>Pequeños momentos, grandes pausas.</p>
+            <div class="product-bottom"><strong>$24.900</strong><button class="add-button">Añadir <span>+</span></button></div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <span>⌕</span>
+        <h3>No encontramos ese producto.</h3>
+        <p>Intenta con otra palabra o explora todas las categorías.</p>
+        <button id="emptyReset">Ver todos los productos</button>
+      </div>
+    </section>
+
+    <section class="brand-banner">
+      <div class="banner-shape">✳</div>
+      <div class="banner-copy reveal">
+        <span>EL SIGUIENTE PASO ES TUYO</span>
+        <h2>¿Tienes algo<br>especial para <em>ofrecer?</em></h2>
+        <p>Haz que tu marca forme parte de un lugar donde las personas descubren nuevas opciones.</p>
+        <a href="../login/login.html" class="banner-button">Conoce MIVORA <span>↗</span></a>
+      </div>
+      <div class="banner-side">MARCAS · PERSONAS · DESCUBRIMIENTOS</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <a href="../index/index.html" class="logo footer-logo">mivora<span>.</span></a>
+        <p>Todo lo que necesitas, en un solo lugar.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index/index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="../login/login.html">Mi cuenta</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MIVORA. Todos los derechos reservados.</span>
+      <span>HECHO PARA DESCUBRIR ✳</span>
+    </div>
+  </footer>
+
+  <!-- VISTA RAPIDA -->
+  <div class="modal-backdrop" id="quickModal">
+    <div class="quick-modal">
+      <button class="close-modal" data-close="quickModal" aria-label="Cerrar">×</button>
+      <div class="modal-image"><img id="modalImage" src="" alt=""></div>
+      <div class="modal-info">
+        <span class="eyebrow">DESCUBRE MIVORA</span>
+        <small id="modalBrand"></small>
+        <h2 id="modalName"></h2>
+        <p id="modalDescription"></p>
+        <strong id="modalPrice"></strong>
+        <span class="modal-code" id="modalCode"></span>
+        <button class="primary-button modal-add" id="modalAdd">Añadir a mi bolsa <span>↗</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARRITO -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <div><span class="eyebrow">TU SELECCIÓN</span><h2>Mi bolsa <span id="drawerCount">(0)</span></h2></div>
+      <button id="closeCart" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty"><span>◇</span><h3>Tu bolsa está vacía</h3><p>Descubre algo que te guste y agrégalo aquí.</p></div>
+    </div>
+    <div class="drawer-footer">
+      <div class="cart-total"><span>Total estimado</span><strong id="cartTotal">$0</strong></div>
+      <button class="checkout-button" id="checkoutButton">Continuar <span>↗</span></button>
+      <small>Esta es una demostración de carrito. No se realizan pagos.</small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="productos.js"></script>
+</body>
+</html>

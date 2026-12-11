@@ -1,0 +1,761 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17251f">
+  <meta name="description" content="MIVORA: descubre productos, marcas y negocios en un solo lugar.">
+
+  <title>MIVORA — Todo lo que necesitas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ======================================
+       MIVORA CINEMATIC LOADER
+  ======================================= -->
+
+  <div class="page-loader" id="pageLoader">
+
+    <div class="loader-background">
+      <div class="loader-light loader-light-one"></div>
+      <div class="loader-light loader-light-two"></div>
+      <div class="loader-grid"></div>
+    </div>
+
+    <div class="loader-particles" id="loaderParticles"></div>
+
+    <div class="loader-content">
+
+      <div class="loader-orbit orbit-outer">
+        <span class="orbit-point point-one"></span>
+        <span class="orbit-point point-two"></span>
+      </div>
+
+      <div class="loader-orbit orbit-inner">
+        <span class="orbit-point point-three"></span>
+      </div>
+
+      <div class="loader-logo-wrap">
+        <div class="loader-logo-glow"></div>
+        <div class="loader-mark">m<span>.</span></div>
+      </div>
+
+      <div class="loader-progress">
+
+        <div class="loader-progress-track">
+          <div class="loader-progress-fill" id="loaderProgress"></div>
+          <div class="loader-progress-glow"></div>
+        </div>
+
+        <div class="loader-progress-info">
+          <span>PREPARANDO TU EXPERIENCIA</span>
+          <strong id="loaderPercentage">00%</strong>
+        </div>
+
+      </div>
+
+      <div class="loader-caption">
+        <span class="loader-caption-line"></span>
+        <p>DESCUBRIENDO <strong>MIVORA</strong></p>
+        <span class="loader-caption-line"></span>
+      </div>
+
+      <div class="loader-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+
+    <div class="loader-corner loader-corner-left">MIVORA®</div>
+    <div class="loader-corner loader-corner-right">EST. 2026</div>
+
+  </div>
+
+
+  <!-- ======================================
+       ANNOUNCEMENT
+  ======================================= -->
+
+  <div class="announcement">
+    <span>UN UNIVERSO DE POSIBILIDADES</span>
+    <span class="announcement-dot"></span>
+    <span>DESCUBRE ALGO NUEVO HOY</span>
+  </div>
+
+
+  <!-- ======================================
+       HEADER
+  ======================================= -->
+
+  <header class="site-header" id="header">
+
+    <a href="./index.html" class="brand">
+      <span class="brand-symbol">m.</span>
+      <span class="brand-name">MIVORA</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#categorias" class="nav-link">Explorar</a>
+      <a href="#productos" class="nav-link">Productos</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#negocios" class="nav-link">Vende con nosotros</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <button class="icon-button" id="searchToggle" aria-label="Buscar">
+        <svg viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m16 16 4 4"></path>
+        </svg>
+      </button>
+
+      <button class="icon-button" id="favoriteToggle" aria-label="Favoritos">
+        <svg viewBox="0 0 24 24">
+          <path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11a4.7 4.7 0 0 1 8.8-2.2 4.7 4.7 0 0 1 8.8 2.2Z"></path>
+        </svg>
+        <span class="action-count" id="favoriteCount">0</span>
+      </button>
+
+      <button class="icon-button cart-button" id="cartToggle" aria-label="Carrito">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"></path>
+          <circle cx="10" cy="21" r="1"></circle>
+          <circle cx="18" cy="21" r="1"></circle>
+        </svg>
+        <span class="action-count" id="cartCount">0</span>
+      </button>
+
+      <a href="../login/login.html" class="account-link">
+        Mi cuenta ↗
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- ======================================
+       SEARCH PANEL
+  ======================================= -->
+
+  <div class="search-panel" id="searchPanel">
+
+    <div class="search-inner">
+
+      <svg viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="m16 16 4 4"></path>
+      </svg>
+
+      <input
+        type="search"
+        id="siteSearch"
+        placeholder="¿Qué estás buscando?"
+      >
+
+      <button id="searchClose" aria-label="Cerrar búsqueda">
+        ✕
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- ======================================
+       MAIN
+  ======================================= -->
+
+  <main>
+
+
+    <!-- ======================================
+         HERO SECTION
+    ======================================= -->
+
+    <section class="hero-premium" id="inicio">
+
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+
+        <span class="hero-kicker">
+          <span></span>
+          TU NUEVO LUGAR FAVORITO
+        </span>
+
+        <h1>
+          Todo lo que<br>
+          buscas, <em>en un</em><br>
+          solo lugar<span class="hero-period">.</span>
+        </h1>
+
+        <p>
+          Explora productos, descubre marcas y encuentra
+          negocios que hacen tu vida más sencilla.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#categorias" class="button-primary">
+            Explorar universo <span>↗</span>
+          </a>
+
+          <a href="#productos" class="button-text">
+            Ver productos <span>→</span>
+          </a>
+
+        </div>
+
+        <div class="hero-bottom-note">
+          <span class="hero-note-line"></span>
+          <span>DESCUBRE · CONECTA · ENCUENTRA</span>
+        </div>
+
+      </div>
+
+
+      <!-- HERO VISUAL -->
+
+      <div class="hero-visual">
+
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
+        <div class="visual-orbit orbit-c"></div>
+
+        <div class="visual-core">
+          <span>m.</span>
+          <small>UNIVERSO MIVORA</small>
+        </div>
+
+        <div class="floating-product floating-product-one">
+
+          <img
+            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80"
+            alt="Audífonos"
+          >
+
+          <div>
+            <small>TECNOLOGÍA</small>
+            <strong>Sonido premium</strong>
+          </div>
+
+        </div>
+
+        <div class="floating-product floating-product-two">
+
+          <img
+            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80"
+            alt="Reloj"
+          >
+
+          <div>
+            <small>ACCESORIOS</small>
+            <strong>Diseño esencial</strong>
+          </div>
+
+        </div>
+
+        <div class="floating-product floating-product-three">
+
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80"
+            alt="Tenis"
+          >
+
+          <div>
+            <small>ESTILO</small>
+            <strong>Nuevas tendencias</strong>
+          </div>
+
+        </div>
+
+        <span class="visual-index">01 — 05</span>
+
+      </div>
+
+      <div class="hero-scroll">
+        <span></span>
+        DESLIZA PARA DESCUBRIR
+      </div>
+
+    </section>
+
+
+    <!-- ======================================
+         3D SHOWCASE
+    ======================================= -->
+
+    <section class="mivora-showcase" id="categorias">
+
+      <video class="showcase-video" autoplay muted loop playsinline>
+        <source src="./assets/fondo-mivora.mp4" type="video/mp4">
+      </video>
+
+      <div class="showcase-overlay"></div>
+      <div class="showcase-noise"></div>
+
+      <div class="showcase-top">
+
+        <div>
+          <span class="showcase-eyebrow">
+            EL UNIVERSO MIVORA · 2026
+          </span>
+
+          <h2>
+            Descubre un mundo<br>
+            <em>sin límites.</em>
+          </h2>
+        </div>
+
+        <p>
+          Productos que inspiran.<br>
+          Marcas que sorprenden.<br>
+          Todo en un mismo lugar.
+        </p>
+
+      </div>
+
+
+      <!-- SHOWCASE CAROUSEL -->
+
+      <div class="showcase-stage">
+
+        <div class="showcase-orbit orbit-one"></div>
+        <div class="showcase-orbit orbit-two"></div>
+
+        <div class="showcase-carousel" id="showcaseCarousel">
+
+
+          <!-- CARD 1 -->
+
+          <article class="showcase-card">
+
+            <div class="showcase-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+                alt="Audífonos"
+              >
+            </div>
+
+            <div class="showcase-card-info">
+              <span>01 / TECNOLOGÍA</span>
+
+              <h3>
+                Sonido que<br>
+                te transporta.
+              </h3>
+
+              <a href="../productos/productos.html">
+                Explorar colección ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- CARD 2 -->
+
+          <article class="showcase-card">
+
+            <div class="showcase-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+                alt="Reloj"
+              >
+            </div>
+
+            <div class="showcase-card-info">
+              <span>02 / ACCESORIOS</span>
+
+              <h3>
+                Detalles que<br>
+                hacen la diferencia.
+              </h3>
+
+              <a href="../productos/productos.html">
+                Explorar colección ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- CARD 3 -->
+
+          <article class="showcase-card">
+
+            <div class="showcase-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+                alt="Tenis deportivos"
+              >
+            </div>
+
+            <div class="showcase-card-info">
+              <span>03 / ESTILO</span>
+
+              <h3>
+                Tu estilo.<br>
+                Tus reglas.
+              </h3>
+
+              <a href="../productos/productos.html">
+                Explorar colección ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- CARD 4 -->
+
+          <article class="showcase-card">
+
+            <div class="showcase-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85"
+                alt="Cuidado personal"
+              >
+            </div>
+
+            <div class="showcase-card-info">
+              <span>04 / CUIDADO</span>
+
+              <h3>
+                Un momento<br>
+                para ti.
+              </h3>
+
+              <a href="../productos/productos.html">
+                Explorar colección ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- CARD 5 -->
+
+          <article class="showcase-card">
+
+            <div class="showcase-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=900&q=85"
+                alt="Bolso"
+              >
+            </div>
+
+            <div class="showcase-card-info">
+              <span>05 / DISEÑO</span>
+
+              <h3>
+                Diseño que<br>
+                te representa.
+              </h3>
+
+              <a href="../productos/productos.html">
+                Explorar colección ↗
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+
+      <!-- SHOWCASE CONTROLS -->
+
+      <div class="showcase-bottom">
+
+        <div class="showcase-counter">
+          <span id="showcaseCurrent">01</span>
+          <span class="counter-line"></span>
+          <span>05</span>
+        </div>
+
+        <div class="showcase-controls">
+          <button id="showcasePrev" aria-label="Anterior">←</button>
+          <button id="showcaseNext" aria-label="Siguiente">→</button>
+        </div>
+
+        <span class="showcase-hint">
+          EXPLORA · DESCUBRE · ENCUENTRA
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- ======================================
+         PRODUCTS
+    ======================================= -->
+
+    <section class="products-section section-light" id="productos">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-eyebrow">
+            UNA SELECCIÓN PARA TI
+          </span>
+
+          <h2>
+            Encuentra eso <em>especial.</em>
+          </h2>
+        </div>
+
+        <a href="../productos/productos.html" class="view-all">
+          Ver todos los productos ↗
+        </a>
+
+      </div>
+
+
+      <!-- PRODUCT FILTERS -->
+
+      <div class="product-toolbar">
+
+        <div class="filter-list" id="filterList">
+
+          <button class="filter-button active" data-filter="Todos">
+            Todos
+          </button>
+
+          <button class="filter-button" data-filter="Tecnología">
+            Tecnología
+          </button>
+
+          <button class="filter-button" data-filter="Moda">
+            Moda
+          </button>
+
+          <button class="filter-button" data-filter="Hogar">
+            Hogar
+          </button>
+
+          <button class="filter-button" data-filter="Cuidado">
+            Cuidado
+          </button>
+
+        </div>
+
+        <span class="product-total" id="productTotal">
+          08 productos
+        </span>
+
+      </div>
+
+
+      <!-- PRODUCT GRID -->
+
+      <div class="product-grid" id="productGrid"></div>
+
+    </section>
+
+
+    <!-- ======================================
+         MANIFESTO
+    ======================================= -->
+
+    <section class="manifesto-section" id="nosotros">
+
+      <div class="manifesto-decoration">m.</div>
+
+      <div class="manifesto-content">
+
+        <span class="section-eyebrow">
+          MÁS QUE UNA TIENDA
+        </span>
+
+        <h2>
+          Las buenas ideas<br>
+          merecen <em>encontrarse.</em>
+        </h2>
+
+        <p>
+          MIVORA conecta personas, productos y negocios en un espacio
+          pensado para descubrir nuevas posibilidades.
+        </p>
+
+        <a href="#negocios" class="manifesto-link">
+          Conoce nuestro universo ↗
+        </a>
+
+      </div>
+
+      <div class="manifesto-side">
+        <span>01</span>
+        <div></div>
+        <span>UN LUGAR PARA DESCUBRIR</span>
+      </div>
+
+    </section>
+
+
+    <!-- ======================================
+         BUSINESS SECTION
+    ======================================= -->
+
+    <section class="business-section" id="negocios">
+
+      <div class="business-copy">
+
+        <span class="section-eyebrow">
+          TU NEGOCIO TAMBIÉN TIENE UN LUGAR
+        </span>
+
+        <h2>
+          Haz que el mundo<br>
+          te <em>descubra.</em>
+        </h2>
+
+        <p>
+          Lleva tus productos y servicios a nuevas personas.
+          Forma parte de un universo de oportunidades.
+        </p>
+
+        <a href="../login/login.html#registro" class="button-primary">
+          Quiero vender en MIVORA <span>↗</span>
+        </a>
+
+      </div>
+
+      <div class="business-visual">
+
+        <div class="business-ring ring-one"></div>
+        <div class="business-ring ring-two"></div>
+
+        <div class="business-symbol">m.</div>
+
+        <span class="business-caption">
+          TU IDEA PUEDE LLEGAR MÁS LEJOS.
+        </span>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ======================================
+       FOOTER
+  ======================================= -->
+
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <a href="./index.html" class="brand footer-brand">
+        <span class="brand-symbol">m.</span>
+        <span class="brand-name">MIVORA</span>
+      </a>
+
+      <p>
+        Todo lo que necesitas,<br>
+        en un solo lugar.
+      </p>
+
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#categorias">Explorar</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="../login/login.html">Iniciar sesión</a>
+        <a href="../login/login.html#registro">Crear cuenta</a>
+        <a href="#negocios">Vende con nosotros</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 MIVORA. Todos los derechos reservados.</span>
+      <span>HECHO PARA DESCUBRIR.</span>
+    </div>
+
+  </footer>
+
+
+  <!-- ======================================
+       CART DRAWER
+  ======================================= -->
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+
+    <div class="drawer-header">
+
+      <div>
+        <span class="section-eyebrow">TU SELECCIÓN</span>
+        <h2>Mi carrito</h2>
+      </div>
+
+      <button class="drawer-close" id="cartClose" aria-label="Cerrar carrito">
+        ✕
+      </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">
+        Tu carrito está esperando algo especial.
+      </p>
+    </div>
+
+    <div class="drawer-footer">
+
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0</strong>
+      </div>
+
+      <button class="checkout-button" id="checkoutButton">
+        Continuar <span>→</span>
+      </button>
+
+      <small>Los precios son demostrativos.</small>
+
+    </div>
+
+  </aside>
+
+
+  <!-- ======================================
+       TOAST NOTIFICATIONS
+  ======================================= -->
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+</body>
+</html>

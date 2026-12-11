@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f3ec">
+
+  <title>Accede a MIVORA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./login.css">
+  <script src="./login.js" defer></script>
+</head>
+
+<body>
+
+  <a class="back-home" href="../index/index.html">
+    ← Volver al inicio
+  </a>
+
+  <main class="auth-shell">
+
+    <!-- LADO DECORATIVO -->
+    <section class="auth-art">
+
+      <a href="../index/index.html" class="brand">
+        mivora<span>.</span>
+      </a>
+
+      <div class="art-copy">
+
+        <span class="eyebrow">
+          UN UNIVERSO POR DESCUBRIR
+        </span>
+
+        <h1>
+          Todo comienza<br>
+          con una <i>conexión.</i>
+        </h1>
+
+        <p>
+          Encuentra productos, descubre negocios
+          y conecta con nuevas posibilidades.
+        </p>
+
+      </div>
+
+      <div class="art-bottom">
+        MIVORA EXPERIENCE — 2026
+      </div>
+
+      <div class="art-orb"></div>
+
+    </section>
+
+    <!-- PANEL DE ACCESO -->
+    <section class="auth-panel">
+
+      <div class="auth-card">
+
+        <div class="mobile-brand">
+          <a href="../index/index.html" class="brand">
+            mivora<span>.</span>
+          </a>
+        </div>
+
+        <!-- INICIAR SESIÓN -->
+        <div id="loginView">
+
+          <span class="eyebrow">
+            QUÉ BUENO TENERTE AQUÍ
+          </span>
+
+          <h2>
+            Inicia sesión<span>.</span>
+          </h2>
+
+          <p class="intro">
+            Ingresa a tu cuenta para continuar explorando MIVORA.
+          </p>
+
+          <form id="loginForm">
+
+            <label for="email">
+              Correo electrónico
+            </label>
+
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="tucorreo@ejemplo.com"
+              autocomplete="email"
+              required
+            >
+
+            <label for="password">
+              Contraseña
+            </label>
+
+            <div class="password-wrap">
+
+              <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="Escribe tu contraseña"
+                autocomplete="current-password"
+                required
+              >
+
+              <button
+                type="button"
+                class="show-password"
+                data-toggle="password"
+              >
+                Ver
+              </button>
+
+            </div>
+
+            <div class="form-options">
+
+              <label class="remember">
+                <input type="checkbox" id="remember">
+                Mantener sesión
+              </label>
+
+              <button
+                type="button"
+                class="text-action"
+                id="forgotPassword"
+              >
+                ¿Olvidaste tu contraseña?
+              </button>
+
+            </div>
+
+            <button class="submit-button" type="submit">
+              Iniciar sesión <span>↗</span>
+            </button>
+
+            <p
+              class="form-message"
+              id="loginMessage"
+              aria-live="polite"
+            ></p>
+
+          </form>
+
+          <p class="switch-copy">
+            ¿Aún no tienes cuenta?
+
+            <button
+              type="button"
+              class="text-action"
+              id="showRegister"
+            >
+              Crear una cuenta
+            </button>
+          </p>
+
+        </div>
+
+        <!-- CREAR CUENTA -->
+        <div id="registerView" hidden>
+
+          <span class="eyebrow">
+            EMPIEZA ALGO NUEVO
+          </span>
+
+          <h2>
+            Crea tu cuenta<span>.</span>
+          </h2>
+
+          <p class="intro">
+            Regístrate para formar parte de MIVORA.
+          </p>
+
+          <form id="registerForm">
+
+            <label for="fullName">
+              Nombre completo
+            </label>
+
+            <input
+              id="fullName"
+              name="fullName"
+              type="text"
+              placeholder="Tu nombre"
+              autocomplete="name"
+              required
+            >
+
+            <label for="registerEmail">
+              Correo electrónico
+            </label>
+
+            <input
+              id="registerEmail"
+              name="email"
+              type="email"
+              placeholder="tucorreo@ejemplo.com"
+              autocomplete="email"
+              required
+            >
+
+            <label for="registerPassword">
+              Crea una contraseña
+            </label>
+
+            <div class="password-wrap">
+
+              <input
+                id="registerPassword"
+                name="password"
+                type="password"
+                minlength="8"
+                placeholder="Mínimo 8 caracteres"
+                autocomplete="new-password"
+                required
+              >
+
+              <button
+                type="button"
+                class="show-password"
+                data-toggle="registerPassword"
+              >
+                Ver
+              </button>
+
+            </div>
+
+            <label class="terms">
+              <input type="checkbox" required>
+              Acepto los términos de uso de demostración.
+            </label>
+
+            <button class="submit-button" type="submit">
+              Crear mi cuenta <span>↗</span>
+            </button>
+
+            <p
+              class="form-message"
+              id="registerMessage"
+              aria-live="polite"
+            ></p>
+
+          </form>
+
+          <p class="switch-copy">
+            ¿Ya tienes cuenta?
+
+            <button
+              type="button"
+              class="text-action"
+              id="showLogin"
+            >
+              Iniciar sesión
+            </button>
+          </p>
+
+        </div>
+
+        <p class="security-note">
+          Versión de demostración. La autenticación real
+          se conectará a un servidor seguro.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
